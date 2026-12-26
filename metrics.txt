@@ -1,0 +1,25 @@
+baseline
+N angle 3.70 offset -115.36 inliers 930 spans 64
+E angle 0.18 offset 104.00 inliers 9013 spans 60
+S angle -7.17 offset -207.81 inliers 1694 spans 53
+W angle 7.20 offset -21.52 inliers 7515 spans 61
+corner deviations [ 3.52  7.34 14.37  3.5 ]
+revisit cells, absolute dz p50/90 533 [0.23789003 2.96105285]
+0 227 [-0.13  0.04  0.14]
+30 115 [-0.42 -0.27 -0.01]
+90 16 [-2.47 -2.26 -2.05]
+120 121 [-3.18 -2.86 -2.69]
+150 54 [-3.02 -2.82 -2.66]
+v7
+N angle 0.76 offset -116.52 inliers 1765 spans 63
+E angle 1.82 offset 101.12 inliers 7909 spans 60
+S angle -0.09 offset -214.72 inliers 146 spans 14
+W angle 1.22 offset -0.45 inliers 13605 spans 63
+corner deviations [1.07 1.91 1.31 0.46]
+revisit cells, absolute dz p50/90 1439 [0.14779055 0.24670374]
+0 301 [-0.34 -0.09  0.09]
+30 309 [0.1  0.19 0.25]
+60 275 [0.14 0.19 0.23]
+90 267 [-0.    0.08  0.17]
+120 230 [-0.17 -0.08  0.04]
+150 57 [-0.28 -0.17 -0.07]

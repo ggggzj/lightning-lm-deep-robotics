@@ -1,0 +1,21 @@
+baseline
+Lightning-LM | Mapping offline | stopped | 181 s | Hz (wall): LiDAR 10.8 | IMU 207.6 | LIO 10.8   received 11098/213167 | LIO updates 10903 | keyframes 718 | points 1677 / matched 1602 | LIO xyz -59.60 -227.20 0.73 m | warnings 0 | errors 191 | ERROR: lidar loop back, dt: -0.00987792
+global points 1211260
+verified finite indexed tiles 14
+loop outliers/total 20/51
+conf.yaml SHA256 a3bb12b9582cd711ec874da6d94c95882d64a65cca2619930611831591e0e58e
+global.pcd SHA256 aff26b479da2d49403521655ca396fbbc00f4f2be0f37a3d118734f232269abd
+keyframes.bin SHA256 dd888aad506be6d32998265f375a11e4b412b321c17eb667a9ad7e447d36975c
+
+v7
+Lightning-LM | Mapping offline | stopped | 152 s | Hz (wall): LiDAR 29.6 | IMU 583.4 | LIO 30.1   received 11098/213167 | LIO updates 11094 | keyframes 717 | points 1679 / matched 1608 | LIO xyz -57.17 -217.68 -2.73 m | warnings 0 | errors 0
+global points 1169228
+verified finite indexed tiles 14
+loop outliers/total 1/7
+conf.yaml SHA256 02d131433bf4d8433c3c1cf7fbba90916916a4a3bec88fb9e80b7d3e1a693019
+global.pcd SHA256 bba8cdbf20b898a55d54bb93bc4e17530c3825ec5a4c2d0816838bba5e116e7e
+keyframes.bin SHA256 0ca6f65566ceaacda1e5c3e308756a7613387749468a97cdeadce86da0b19592
+
+Release run_slam_offline SHA256 39f5a0976a1a9455002122db6d8a0bf0d1e8a1b76796a8c5d8de34174ff1cf2b
+baseline liblightning.libs.so SHA256 1e9f2f62888b315fe62d6ce3dfe086a909c76c98cece423813344942237469a0
+v7 liblightning.libs.so SHA256 6d6f0274eeea449fe6313a5df5864fab88130d1daaee042cf74ad28632c82e16
